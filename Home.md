@@ -20,8 +20,8 @@ print "Hello World";
 Khai báo biến trong PHP:
 ```php
 $bien = 'Du lieu bat ki';
-Kiểu dữ liệu hợp lệ: chuỗi ký tự, số nguyên, số thực, True/False, mảng, đối tượng, NULL.
 ```
+Kiểu dữ liệu hợp lệ: chuỗi ký tự, số nguyên, số thực, True/False, mảng, đối tượng, NULL.
 Chú thích:
 * Thích một dòng:
 ```php
