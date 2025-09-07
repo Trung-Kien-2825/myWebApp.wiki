@@ -12,15 +12,19 @@ Bắt đầu một khối mã PHP bằng thẻ PHP:
 <?php
 ?>
 In ra màn:
+```php
 echo "Programming PHP";
 print "Hello World";
 Khai báo biến trong PHP:
+```php
 $bien = 'Du lieu bat ki';
 Kiểu dữ liệu hợp lệ: chuỗi ký tự, số nguyên, số thực, True/False, mảng, đối tượng, NULL.
 Chú thích:
 * Thích một dòng:
+```php
 //Chú thích một dòng
 * Chú thích nhiều dòng
+```php
 /*Chú thích
  *nhiều dòng
  */
@@ -28,6 +32,7 @@ Chú thích:
 Giống với các ngôn ngữ khác PHP có đủ cấu trúc điều khiển như:
 * Điều kiện: if...else
 Câu lệnh:
+```php
 if ($So > 0){
     echo "So duong";
 } elseif ($So = 0) {
@@ -37,9 +42,11 @@ if ($So > 0){
 }
 * Lặp: For / while /do...while
 For:
+```php
 for ($i = 0; $i < 5; $i++)
     { echo $i; }
 While:
+```php
 while $i = 0;
 while ($i < 5)
 {
@@ -47,6 +54,7 @@ while ($i < 5)
   $i++;
 }
 Do...while:
+```php
 $i = 0;
 do {
   echo $i;
@@ -54,6 +62,7 @@ do {
 }
 while ($i < 5);
 * Switch...case:
+```php
 $option = "edit";
 switch ($option) {
     case "add":
@@ -71,6 +80,7 @@ switch ($option) {
 ### 4. Hàm
 Giống như các ngôn ngữ khác hàm trong PHP là một khối lệnh được đóng gói, có thể gọi lại nhiều lần.
 Cú pháp chung:
+```php
 <?php
 function tên_hàm($tham_so1, $tham_so2, ...) {
     // Khối lệnh cần thực hiện
