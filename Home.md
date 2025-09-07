@@ -8,6 +8,7 @@
 * Có những framework mạnh như Laravel, Symfony, CodeIgniter, ...
 ### 2. Cú pháp PHP cơ bản
 Bắt đầu một khối mã PHP bằng thẻ PHP:
+```php
 <?php
 ?>
 In ra màn:
