@@ -104,4 +104,4 @@ function tên_hàm($tham_so1, $tham_so2, ...) {
 * Xử lý biểu mẫu: Thu thập và xử lý dữ liệu từ các form đăng nhập, đăng ký, hoặc liên hệ.
 * Tương tác với cơ sở dữ liệu: Kết nối và thao tác với các cơ sở dữ liệu như MySQL để lưu trữ và truy xuất thông tin.
 * Quản lý phiên và người dùng: Giúp quản lý trạng thái đăng nhập của người dùng trên trang web.
-## Tuần 2: 
+## Tuần 2: Xây dựng ứng dụng web với Laravel
