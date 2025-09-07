@@ -11,23 +11,28 @@ Bắt đầu một khối mã PHP bằng thẻ PHP:
 ```php
 <?php
 ?>
+```
 In ra màn:
 ```php
 echo "Programming PHP";
 print "Hello World";
+```
 Khai báo biến trong PHP:
 ```php
 $bien = 'Du lieu bat ki';
 Kiểu dữ liệu hợp lệ: chuỗi ký tự, số nguyên, số thực, True/False, mảng, đối tượng, NULL.
+```
 Chú thích:
 * Thích một dòng:
 ```php
 //Chú thích một dòng
+```
 * Chú thích nhiều dòng
 ```php
 /*Chú thích
  *nhiều dòng
  */
+```
 ### 3. Cấu trúc điều khiển
 Giống với các ngôn ngữ khác PHP có đủ cấu trúc điều khiển như:
 * Điều kiện: if...else
@@ -40,11 +45,13 @@ if ($So > 0){
 } else {
      echo "So am";
 }
+```
 * Lặp: For / while /do...while
 For:
 ```php
 for ($i = 0; $i < 5; $i++)
     { echo $i; }
+```
 While:
 ```php
 while $i = 0;
@@ -53,6 +60,7 @@ while ($i < 5)
   echo###  $i;
   $i++;
 }
+```
 Do...while:
 ```php
 $i = 0;
@@ -61,6 +69,7 @@ do {
   $i++;
 }
 while ($i < 5);
+```
 * Switch...case:
 ```php
 $option = "edit";
@@ -77,6 +86,7 @@ switch ($option) {
     default:
         echo "Lựa chọn không hợp lệ";
 }
+```
 ### 4. Hàm
 Giống như các ngôn ngữ khác hàm trong PHP là một khối lệnh được đóng gói, có thể gọi lại nhiều lần.
 Cú pháp chung:
@@ -87,6 +97,7 @@ function tên_hàm($tham_so1, $tham_so2, ...) {
     return $giatri;  // (có thể có hoặc không)
 }
 ?>
+```
 ### 5. Vai trò
 Đây là phần tổng hợp, giải thích tại sao các kiến thức trên lại quan trọng. PHP đóng vai trò là "bộ não" của trang web, xử lý các tác vụ như:
 * Tạo nội dung động: Tạo ra các trang web có nội dung thay đổi tùy theo người dùng hoặc dữ liệu từ cơ sở dữ liệu.
