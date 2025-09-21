@@ -20,7 +20,6 @@
 `$user = User::find(1);
 $user->name = "Tên mới";
 $user->save();
-
 `
 * Xóa dữ liệu:
 `User::destroy(1);
