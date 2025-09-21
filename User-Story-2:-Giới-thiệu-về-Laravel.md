@@ -15,16 +15,16 @@ Một số điểm nổi bật của Laravel:
 * Link tải: https://getcomposer.org/download
 * Chạy file .exe đã tải về.
 ### 3. Cấu trúc dự án Laravel
-App: chứa logic chính (Http, Models, Providers).
-Bootstrap: khởi động & tối ưu hiệu năng.
-Config: cấu hình ứng dụng.
-Database: migrations, seeders, factories.
-Public: index.php, assets (CSS, JS, hình ảnh).
-Resources: Blade template, CSS, JS.
-Routes: định nghĩa route (web, api, console).
-Storage: chứa logs, cache, file upload.
-Tests: chứa test case (php artisan test).
-Vendor: thư viện từ Composer.
+* App: chứa logic chính (Http, Models, Providers).
+* Bootstrap: khởi động & tối ưu hiệu năng.
+* Config: cấu hình ứng dụng.
+* Database: migrations, seeders, factories.
+* Public: index.php, assets (CSS, JS, hình ảnh).
+* Resources: Blade template, CSS, JS.
+* Routes: định nghĩa route (web, api, console).
+* Storage: chứa logs, cache, file upload.
+* Tests: chứa test case (php artisan test).
+* Vendor: thư viện từ Composer.
 ### 4. Cấu trúc thư mục Laravel
 Thư mục chính:
 * app/: Nơi chứa code chính
