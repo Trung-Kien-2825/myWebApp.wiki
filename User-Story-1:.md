@@ -1,6 +1,4 @@
-
-# PHP programming
-## Tuần 1: Giới thiệu về PHP và Laravel
+## Chương I: Giới thiệu về PHP và Laravel
 ### 1. Giới thiệu PHP
 * PHP (Hypertext Preprocessor) là ngôn ngữ lập trình kịch bản phía máy  mã nguồn mở.
 * Được dùng chủ yếu để tạo và phát triển các ứng dụng web động.
