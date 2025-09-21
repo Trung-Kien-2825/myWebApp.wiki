@@ -1,4 +1,3 @@
-# Chương II: Giới thiệu về Laravel
 ### 1. Laravel
   Laravel là một framework PHP mã nguồn mở được phát triển để giúp lập trình viên xây dựng ứng dụng web nhanh chóng, gọn gàng và dễ bảo trì hơn.
 Một số điểm nổi bật của Laravel:
