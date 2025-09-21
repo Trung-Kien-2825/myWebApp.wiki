@@ -1,4 +1,3 @@
-# Controllers
 ### Controllers: là các lớp PHP trong Laravel có nhiệm vụ xử lý yêu cầu HTTP đến từ client và trả về phản hồi.
 ### Chức năng chính:
 * Tiếp nhận yêu cầu từ Route.
