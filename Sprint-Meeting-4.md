@@ -25,6 +25,7 @@ class Khachhang extends Model
         'Sodienthoai',
     ];
 }
+```
 
 ## User Story 8: Database Migration
 ### Định nghĩa:
