@@ -24,7 +24,6 @@ Route::get('/', function () {
 ### Lệnh tạo file controllers: 'php artisan make:controller Ten_controllers'
 ### Ví dụ:
 ``
-``
  class ThuVienController extends Controller
  {
      public function welcome(){
@@ -38,7 +37,6 @@ Route::get('/', function () {
          return view('tailieu', compact('name'));
      }
  }
-``
 ``
 
 ## View
