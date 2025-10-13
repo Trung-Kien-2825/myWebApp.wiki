@@ -6,7 +6,7 @@ Database model là cách tổ chức, cấu trúc và định nghĩa các mối 
 * Thuộc tính (Attribute) – các cột trong bảng, đại diện cho thông tin chi tiết.
 * Thực thể (Entity) – một đối tượng cụ thể trong code (ví dụ: sinh viên, sản phẩm...).
 * Quan hệ (Relationship) – mô tả mối liên kết giữa các thực thể.
-'''
+```
 use Illuminate\Database\Eloquent\Model;
 
 class Sanpham extends Model
