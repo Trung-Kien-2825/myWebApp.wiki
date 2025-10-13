@@ -75,7 +75,3 @@ $user->save();
 * Xóa dữ liệu:
 `User::destroy(1);
 `
-### Thực hiện:
-* Bước 1: key generate
-* Bước 2: migrate
-* Bước 3: db:seed
