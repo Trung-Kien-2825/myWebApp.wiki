@@ -4,11 +4,11 @@
 * Nó có nhiệm vụ: khi người dùng gửi một HTTP request (ví dụ: GET, POST, PUT, DELETE qua URL), thì Laravel sẽ dò trong danh sách route để tìm hàm xử lý
 (controller, closure, view, JSON, …) tương ứng và trả về phản hồi (HTML, JSON, redirect, file,…).
 ### Ví dụ:
-``
+```
 Route::get('/', function () {
     return 'Hello world';
 });
-``
+```
 * Route: cho biết đây là route.
 * get: Xử lý khi người dùng 'truy cập' URL bằng trình duyệt. Ngoài ra còn post() khi 'gửi form', put() khi 'cập nhật', delete() khi 'xóa'.
 * '/': Nơi ghi đường dẫn, '/' mặc định là trang chủ.
