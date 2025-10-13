@@ -29,9 +29,9 @@ Route::get('/', function () {
      public function welcome(){
 
          $name = [
-                 ["Trang 1", "Tai lieu 1"]
-                 ["Trang 2", "Tai lieu 1"]
-                 ["Trang 1", "Tai lieu 2"]
+                 ["Trang 1", "Tai lieu 1"],
+                 ["Trang 2", "Tai lieu 1"],
+                 ["Trang 1", "Tai lieu 2"],
                  ["Trang 2", "Tai lieu 2"]
                  ];
          return view('tailieu', compact('name'));
