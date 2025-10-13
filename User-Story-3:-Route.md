@@ -1,4 +1,6 @@
-### Định tuyến (Routing) là quá trình ánh xạ yêu cầu HTTP đến đoạn mã xử lý trong ứng dụng.
+### Định tuyến (Routing):
+* Là quá trình ánh xạ yêu cầu HTTP đến đoạn mã xử lý trong ứng dụng.
+* Nó có nhiệm vụ: khi người dùng gửi một HTTP request (ví dụ: GET, POST, PUT, DELETE qua URL), thì Laravel sẽ dò trong danh sách route để tìm hàm xử lý (controller, closure, view, JSON, …) tương ứng và trả về phản hồi (HTML, JSON, redirect, file,…).
 ### Các tuyến đường (route) được khai báo trong thư mục routes/
 * web.php: dành cho giao diện web.
 * api.php: dành cho API.
