@@ -24,19 +24,19 @@ Route::get('/', function () {
 ### Lệnh tạo file controllers: 'php artisan make:controller Ten_controllers'
 ### Ví dụ:
 ``
-class ThuVienController extends Controller
-{
-    public function welcome(){
+ class ThuVienController extends Controller
+ {
+     public function welcome(){
 
-        $name = [
-                ["Trang 1", "Tai lieu 1"]
-                ["Trang 2", "Tai lieu 1"]
-                ["Trang 1", "Tai lieu 2"]
-                ["Trang 2", "Tai lieu 2"]
-                ];
-        return view('tailieu', compact('name'));
-    }
-}
+         $name = [
+                 ["Trang 1", "Tai lieu 1"]
+                 ["Trang 2", "Tai lieu 1"]
+                 ["Trang 1", "Tai lieu 2"]
+                 ["Trang 2", "Tai lieu 2"]
+                 ];
+         return view('tailieu', compact('name'));
+     }
+ }
 ``
 
 ## View
