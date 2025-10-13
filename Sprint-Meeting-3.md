@@ -23,7 +23,7 @@ Route::get('/', function () {
 * Trả về phản hồi: có thể là view (Blade template), JSON (API), hoặc redirect.
 ### Lệnh tạo file controllers: 'php artisan make:controller Ten_controllers'
 ### Ví dụ:
-``
+```
  class ThuVienController extends Controller
  {
      public function welcome(){
@@ -37,7 +37,7 @@ Route::get('/', function () {
          return view('tailieu', compact('name'));
      }
  }
-``
+```
 
 ## View
 ### Định nghĩa:
